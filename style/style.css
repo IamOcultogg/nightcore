@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: rgb(128, 122, 122);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(82, 79, 79);
+}
+
+main {
+    flex: 1;
+    min-height: 120vh;
+}
+
+.site-header {
+    padding: 1rem;
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+    margin-bottom: 15px;
+    border: 1px solid rgb(82, 79, 79);
+}
+
+.site-footer {
+    padding: 1rem;
+    background-color: rgb(0, 0, 0);
+    text-align: right;
+    margin-top: 15px;
+    border: 1px solid rgb(82, 79, 79);
+}
+
+.scroll-indicator {
+    --scroll-progress: 0%;
+    --scroll-color: #46c7f5;
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: white;
+    background: conic-gradient(
+        var(--scroll-color) 0%,
+        var(--scroll-color) var(--scroll-progress),
+        #333 var(--scroll-progress),
+        #333 100%
+    );
+}
+
+.scroll-indicator::before {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border-radius: 50%;
+    background-color: black;
+}
+
+.scroll-indicator span {
+    position: relative;
+}
