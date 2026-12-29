@@ -22,4 +22,8 @@ function updateScrollIndicator() {
 
 window.addEventListener("scroll", updateScrollIndicator, { passive: true });
 window.addEventListener("resize", updateScrollIndicator);
+<<<<<<< HEAD
 updateScrollIndicator();
+=======
+updateScrollIndicator();
+>>>>>>> b57c666fd5b622834962d49977d5bd48bf5296b2
