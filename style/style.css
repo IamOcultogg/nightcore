@@ -1,6 +1,5 @@
 * {
     box-sizing: border-box;
-<<<<<<< HEAD
 
 }
 nav {
@@ -22,16 +21,12 @@ nav ul li a {
     color: rgb(255,255,255);
     text-decoration: none;
     padding: 0.5rem 1rem;
-    display: black;
+    display: block;
 }
 nav ul li a:hover {
     background-color: rgb(57,57,57);
     border-radius: 5px;
 }
-=======
-}
-
->>>>>>> b57c666fd5b622834962d49977d5bd48bf5296b2
 body {
     background-color: black;
     color: rgb(128, 122, 122);
